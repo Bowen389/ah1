@@ -1,5 +1,5 @@
 {
-  "asof": "2026-10-30T21:38:36.914254+08:00",
+  "asof": "2026-11-30T17:15:26.686451+08:00",
   "source": "Eastmoney RPT_F10_ORG_BASICINFO STR_CODEA/STR_CODEH",
   "pairs": [
     {
@@ -1258,7 +1258,7 @@
       "SECURITY_CODE": "601899",
       "SECURITY_NAME_ABBR": "紫金矿业",
       "STR_CODEA": "601899.SH",
-      "STR_CODEH": "02899.HK",
+      "STR_CODEH": "02958.HK,02899.HK",
       "LISTING_DATE": "2008-04-25 00:00:00",
       "LISTING_STATE": "0"
     },
@@ -1465,7 +1465,7 @@
       "SECURITY_CODE": "603993",
       "SECURITY_NAME_ABBR": "洛阳钼业",
       "STR_CODEA": "603993.SH",
-      "STR_CODEH": "03993.HK",
+      "STR_CODEH": "02957.HK,03993.HK",
       "LISTING_DATE": "2012-10-09 00:00:00",
       "LISTING_STATE": "0"
     },

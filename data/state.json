@@ -129,14 +129,16 @@
       "qty": 200,
       "entry_date": "2026-11-02",
       "cost": 10575.11,
-      "locked_until": null
+      "locked_until": null,
+      "exit_pending": true
     },
     "sh601077": {
       "name": "渝农商行",
       "qty": 1600,
       "entry_date": "2026-11-02",
       "cost": 11621.12,
-      "locked_until": null
+      "locked_until": null,
+      "exit_pending": true
     }
   },
   "signals": {
@@ -645,6 +647,258 @@
       "factor_date": "2026-10-30",
       "sha256": "2f06971f468cd48e136148b4c2aba5117e2c4d5e69db825c7198bb08eff730e5",
       "attempt_time": "2026-11-02T16:00:03.606397+08:00"
+    },
+    "2026-11-30": {
+      "id": "AH10_2026-11-30",
+      "signal_date": "2026-11-30",
+      "generated_at": "2026-11-30T17:15:43.161920+08:00",
+      "buy_date": "2026-12-01",
+      "eligible_count": 161,
+      "selection_fraction": 0.1,
+      "selected": [
+        {
+          "symbol": "sh603259",
+          "name": "药明康德",
+          "H_symbol": "hk02359",
+          "A_listing_date": "2018-05-08",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 153.5,
+          "H_close_HKD": 197.5,
+          "A_volume_shares": 38091800.0,
+          "premium": -0.0926319348633865
+        },
+        {
+          "symbol": "sh600036",
+          "name": "招商银行",
+          "H_symbol": "hk03968",
+          "A_listing_date": "2002-04-09",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 41.99,
+          "H_close_HKD": 51.95,
+          "A_volume_shares": 148103000.0,
+          "premium": -0.05636827588798243
+        },
+        {
+          "symbol": "sh603986",
+          "name": "兆易创新",
+          "H_symbol": "hk03986",
+          "A_listing_date": "2016-08-18",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 239.07,
+          "H_close_HKD": 272.8,
+          "A_volume_shares": 62337200.0,
+          "premium": 0.023111404904895272
+        },
+        {
+          "symbol": "sz002384",
+          "name": "东山精密",
+          "H_symbol": "hk02384",
+          "A_listing_date": "2010-04-09",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 87.75,
+          "H_close_HKD": 99.05,
+          "A_volume_shares": 181869300.0,
+          "premium": 0.0342722096962329
+        },
+        {
+          "symbol": "sz000338",
+          "name": "潍柴动力",
+          "H_symbol": "hk02338",
+          "A_listing_date": "2007-04-30",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 20.35,
+          "H_close_HKD": 22.3,
+          "A_volume_shares": 135324600.0,
+          "premium": 0.06537318321151941
+        },
+        {
+          "symbol": "sz000333",
+          "name": "美的集团",
+          "H_symbol": "hk00300",
+          "A_listing_date": "2013-09-18",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 92.58,
+          "H_close_HKD": 100.1,
+          "A_volume_shares": 39470100.0,
+          "premium": 0.07975521256552343
+        },
+        {
+          "symbol": "sz002475",
+          "name": "立讯精密",
+          "H_symbol": "hk02475",
+          "A_listing_date": "2010-09-15",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 51.02,
+          "H_close_HKD": 51.55,
+          "A_volume_shares": 122554200.0,
+          "premium": 0.15545755077241719
+        },
+        {
+          "symbol": "sh601328",
+          "name": "交通银行",
+          "H_symbol": "hk03328",
+          "A_listing_date": "2007-05-15",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 8.77,
+          "H_close_HKD": 8.73,
+          "A_volume_shares": 326249700.0,
+          "premium": 0.17280972901970415
+        },
+        {
+          "symbol": "sh600585",
+          "name": "海螺水泥",
+          "H_symbol": "hk00914",
+          "A_listing_date": "2002-02-07",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 17.86,
+          "H_close_HKD": 17.7,
+          "A_volume_shares": 24643100.0,
+          "premium": 0.1780138554480699
+        },
+        {
+          "symbol": "sh601919",
+          "name": "中远海控",
+          "H_symbol": "hk01919",
+          "A_listing_date": "2007-06-26",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 17.52,
+          "H_close_HKD": 17.15,
+          "A_volume_shares": 100121200.0,
+          "premium": 0.19264773515378208
+        },
+        {
+          "symbol": "sh600690",
+          "name": "海尔智家",
+          "H_symbol": "hk06690",
+          "A_listing_date": "1993-11-19",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 21.9,
+          "H_close_HKD": 21.4,
+          "A_volume_shares": 52059700.0,
+          "premium": 0.19473765525042985
+        },
+        {
+          "symbol": "sh601318",
+          "name": "中国平安",
+          "H_symbol": "hk02318",
+          "A_listing_date": "2007-03-01",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 55.8,
+          "H_close_HKD": 53.95,
+          "A_volume_shares": 108293400.0,
+          "premium": 0.20749394110701447
+        },
+        {
+          "symbol": "sh600276",
+          "name": "恒瑞医药",
+          "H_symbol": "hk01276",
+          "A_listing_date": "2000-10-18",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 49.0,
+          "H_close_HKD": 47.2,
+          "A_volume_shares": 54954500.0,
+          "premium": 0.21198234008165096
+        },
+        {
+          "symbol": "sh600660",
+          "name": "福耀玻璃",
+          "H_symbol": "hk03606",
+          "A_listing_date": "1993-06-10",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 54.77,
+          "H_close_HKD": 52.0,
+          "A_volume_shares": 15108300.0,
+          "premium": 0.22965026474412853
+        },
+        {
+          "symbol": "sh601658",
+          "name": "邮储银行",
+          "H_symbol": "hk01658",
+          "A_listing_date": "2019-12-10",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 5.78,
+          "H_close_HKD": 5.455,
+          "A_volume_shares": 257222800.0,
+          "premium": 0.23701593404933008
+        },
+        {
+          "symbol": "sz002352",
+          "name": "顺丰控股",
+          "H_symbol": "hk06936",
+          "A_listing_date": "2010-02-05",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 32.44,
+          "H_close_HKD": 29.28,
+          "A_volume_shares": 34920200.0,
+          "premium": 0.29345696421471845
+        },
+        {
+          "symbol": "sh601077",
+          "name": "渝农商行",
+          "H_symbol": "hk03618",
+          "A_listing_date": "2019-10-29",
+          "factor_date": "2026-11-30",
+          "FX_date": "2026-11-30",
+          "HKD_CNY": 0.8565600000000001,
+          "excluded": null,
+          "A_close": 6.99,
+          "H_close_HKD": 6.295,
+          "A_volume_shares": 125773000.0,
+          "premium": 0.29635411809975154
+        }
+      ],
+      "attempted": false,
+      "bootstrap_exception": false,
+      "factor_date": "2026-11-30",
+      "sha256": "a6aa75f89010d35b9999ab1a0c849131b0d9f4a6254c4238bbd46a54623a3b35"
     }
   },
   "events": [
@@ -1289,6 +1543,38 @@
       "qty": 100,
       "record": "2026-11-27",
       "ex": "2026-11-30"
+    },
+    {
+      "id": 53,
+      "kind": "EX_DIVIDEND",
+      "time": "2026-11-30T17:15:26.686451+08:00",
+      "symbol": "sz000333",
+      "net_receivable": 40.0,
+      "bonus": 0,
+      "assumed_due": "2026-12-28"
+    },
+    {
+      "id": 54,
+      "kind": "MISSED_CLOSE_INTENT",
+      "time": "2026-11-30T17:15:26.686451+08:00",
+      "symbol": "sh601318",
+      "reason": "no_preclose_intent_retry_next_session"
+    },
+    {
+      "id": 55,
+      "kind": "MISSED_CLOSE_INTENT",
+      "time": "2026-11-30T17:15:26.686451+08:00",
+      "symbol": "sh601077",
+      "reason": "no_preclose_intent_retry_next_session"
+    },
+    {
+      "id": "AH10_2026-11-30",
+      "kind": "SIGNAL_FROZEN",
+      "time": "2026-11-30T17:15:43.161920+08:00",
+      "count": 17,
+      "eligible": 161,
+      "buy_date": "2026-12-01",
+      "sha256": "a6aa75f89010d35b9999ab1a0c849131b0d9f4a6254c4238bbd46a54623a3b35"
     }
   ],
   "sell_intents": {},
@@ -1302,76 +1588,84 @@
       "bonus": 0.0
     }
   },
-  "receivables": [],
-  "actions_applied": [],
+  "receivables": [
+    {
+      "key": "sz000333:2026-11-27:2026-11-30",
+      "amount": 40.0,
+      "due": "2026-12-28"
+    }
+  ],
+  "actions_applied": [
+    "sz000333:2026-11-27:2026-11-30"
+  ],
   "marks": {
     "sh600036": {
-      "date": "2026-11-27",
-      "price": 42.58
+      "date": "2026-11-30",
+      "price": 41.99
     },
     "sz000338": {
-      "date": "2026-11-27",
-      "price": 19.95
+      "date": "2026-11-30",
+      "price": 20.35
     },
     "sz000333": {
-      "date": "2026-11-27",
-      "price": 92.99
+      "date": "2026-11-30",
+      "price": 92.58
     },
     "sh600276": {
-      "date": "2026-11-27",
-      "price": 48.87
+      "date": "2026-11-30",
+      "price": 49.0
     },
     "sh601899": {
-      "date": "2026-11-27",
-      "price": 24.85
+      "date": "2026-11-30",
+      "price": 24.9
     },
     "sh601328": {
-      "date": "2026-11-27",
-      "price": 9.02
+      "date": "2026-11-30",
+      "price": 8.77
     },
     "sh601919": {
-      "date": "2026-11-27",
-      "price": 17.48
+      "date": "2026-11-30",
+      "price": 17.52
     },
     "sz002475": {
-      "date": "2026-11-27",
-      "price": 50.6
+      "date": "2026-11-30",
+      "price": 51.02
     },
     "sh601658": {
-      "date": "2026-11-27",
-      "price": 5.89
+      "date": "2026-11-30",
+      "price": 5.78
     },
     "sh600690": {
-      "date": "2026-11-27",
-      "price": 22.05
+      "date": "2026-11-30",
+      "price": 21.9
     },
     "sh600660": {
-      "date": "2026-11-27",
-      "price": 55.13
+      "date": "2026-11-30",
+      "price": 54.77
     },
     "sh600031": {
-      "date": "2026-11-27",
-      "price": 18.57
+      "date": "2026-11-30",
+      "price": 19.07
     },
     "sh600012": {
-      "date": "2026-11-27",
-      "price": 17.83
+      "date": "2026-11-30",
+      "price": 17.36
     },
     "sh600026": {
-      "date": "2026-11-27",
-      "price": 16.82
+      "date": "2026-11-30",
+      "price": 17.03
     },
     "sh600585": {
-      "date": "2026-11-27",
-      "price": 17.76
+      "date": "2026-11-30",
+      "price": 17.86
     },
     "sh601318": {
-      "date": "2026-11-27",
-      "price": 55.01
+      "date": "2026-11-30",
+      "price": 55.8
     },
     "sh601077": {
-      "date": "2026-11-27",
-      "price": 7.05
+      "date": "2026-11-30",
+      "price": 6.99
     }
   },
   "nav_history": {
@@ -1627,7 +1921,18 @@
       "positions": 17,
       "stale_marks": [],
       "final_close_mark": true
+    },
+    "2026-11-30": {
+      "asof": "2026-11-30T17:15:43.161920+08:00",
+      "cash": 18441.14,
+      "market_value": 183127.0,
+      "receivable": 40.0,
+      "nav": 201608.14,
+      "return": 0.008040700000000012,
+      "positions": 17,
+      "stale_marks": [],
+      "final_close_mark": true
     }
   },
-  "last_run": "2026-11-27T17:58:39.337034+08:00"
+  "last_run": "2026-11-30T17:15:43.161920+08:00"
 }
