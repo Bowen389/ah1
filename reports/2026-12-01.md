@@ -1,17 +1,17 @@
 # AH溢价最低10% · 20万元模拟账户
 
-更新时间：2026-12-01T07:16:22.293248+08:00（北京时间）
+更新时间：2026-12-01T11:43:47.596595+08:00（北京时间）
 
 **PAPER_ONLY：没有真实券商订单。**
 
 - 初始资金：200,000.00元
 - 现金：18,441.14元
-- 持仓市值：183,127.00元
+- 持仓市值：183,613.00元
 - 应收红利：40.00元
-- 总资产：201,608.14元
-- 累计收益：0.80%
+- 总资产：202,094.14元
+- 累计收益：1.05%
 - 持仓数：17
-- 未更新收盘估值：sh600012, sh600026, sh600031, sh600036, sh600276, sh600585, sh600660, sh600690, sh601077, sh601318, sh601328, sh601658, sh601899, sh601919, sz000333, sz000338, sz002475
+- 未更新收盘估值：无
 
 ## 持仓
 
@@ -37,188 +37,145 @@
 
 ## 待执行候选
 
-### 2026-11-30信号 → 2026-12-01模拟买入
-
-合格样本161只，向上取整选最低10%共17只。
-
-|代码|名称|H代码|溢价率|参考均分预算|
-|---|---|---|---:|---:|
-|sh603259|药明康德|hk02359|-9.26%|11859.30|
-|sh600036|招商银行|hk03968|-5.64%|11859.30|
-|sh603986|兆易创新|hk03986|2.31%|11859.30|
-|sz002384|东山精密|hk02384|3.43%|11859.30|
-|sz000338|潍柴动力|hk02338|6.54%|11859.30|
-|sz000333|美的集团|hk00300|7.98%|11859.30|
-|sz002475|立讯精密|hk02475|15.55%|11859.30|
-|sh601328|交通银行|hk03328|17.28%|11859.30|
-|sh600585|海螺水泥|hk00914|17.80%|11859.30|
-|sh601919|中远海控|hk01919|19.26%|11859.30|
-|sh600690|海尔智家|hk06690|19.47%|11859.30|
-|sh601318|中国平安|hk02318|20.75%|11859.30|
-|sh600276|恒瑞医药|hk01276|21.20%|11859.30|
-|sh600660|福耀玻璃|hk03606|22.97%|11859.30|
-|sh601658|邮储银行|hk01658|23.70%|11859.30|
-|sz002352|顺丰控股|hk06936|29.35%|11859.30|
-|sh601077|渝农商行|hk03618|29.64%|11859.30|
 
 ## 最近事件
 
 ```json
 [
   {
-    "id": 42,
+    "id": 59,
     "kind": "REJECT",
-    "time": "2026-11-02T16:00:03.606397+08:00",
-    "symbol": "sh601919",
+    "time": "2026-12-01T11:43:47.596595+08:00",
+    "symbol": "sh603986",
     "side": "BUY",
     "reason": "existing_position_or_slots_full",
-    "signal": "AH10_2026-10-30"
+    "signal": "AH10_2026-11-30"
   },
   {
-    "id": 43,
+    "id": 60,
     "kind": "REJECT",
-    "time": "2026-11-02T16:00:03.606397+08:00",
-    "symbol": "sh601328",
+    "time": "2026-12-01T11:43:47.596595+08:00",
+    "symbol": "sz002384",
     "side": "BUY",
     "reason": "existing_position_or_slots_full",
-    "signal": "AH10_2026-10-30"
+    "signal": "AH10_2026-11-30"
   },
   {
-    "id": 44,
+    "id": 61,
     "kind": "REJECT",
-    "time": "2026-11-02T16:00:03.606397+08:00",
+    "time": "2026-12-01T11:43:47.596595+08:00",
+    "symbol": "sz000338",
+    "side": "BUY",
+    "reason": "existing_position_or_slots_full",
+    "signal": "AH10_2026-11-30"
+  },
+  {
+    "id": 62,
+    "kind": "REJECT",
+    "time": "2026-12-01T11:43:47.596595+08:00",
+    "symbol": "sz000333",
+    "side": "BUY",
+    "reason": "existing_position_or_slots_full",
+    "signal": "AH10_2026-11-30"
+  },
+  {
+    "id": 63,
+    "kind": "REJECT",
+    "time": "2026-12-01T11:43:47.596595+08:00",
     "symbol": "sz002475",
     "side": "BUY",
     "reason": "existing_position_or_slots_full",
-    "signal": "AH10_2026-10-30"
+    "signal": "AH10_2026-11-30"
   },
   {
-    "id": 45,
+    "id": 64,
     "kind": "REJECT",
-    "time": "2026-11-02T16:00:03.606397+08:00",
-    "symbol": "sh601658",
+    "time": "2026-12-01T11:43:47.596595+08:00",
+    "symbol": "sh601328",
     "side": "BUY",
     "reason": "existing_position_or_slots_full",
-    "signal": "AH10_2026-10-30"
+    "signal": "AH10_2026-11-30"
   },
   {
-    "id": 46,
+    "id": 65,
     "kind": "REJECT",
-    "time": "2026-11-02T16:00:03.606397+08:00",
-    "symbol": "sh600690",
-    "side": "BUY",
-    "reason": "existing_position_or_slots_full",
-    "signal": "AH10_2026-10-30"
-  },
-  {
-    "id": 47,
-    "kind": "REJECT",
-    "time": "2026-11-02T16:00:03.606397+08:00",
-    "symbol": "sh600660",
-    "side": "BUY",
-    "reason": "existing_position_or_slots_full",
-    "signal": "AH10_2026-10-30"
-  },
-  {
-    "id": 48,
-    "kind": "REJECT",
-    "time": "2026-11-02T16:00:03.606397+08:00",
+    "time": "2026-12-01T11:43:47.596595+08:00",
     "symbol": "sh600585",
     "side": "BUY",
     "reason": "existing_position_or_slots_full",
-    "signal": "AH10_2026-10-30"
+    "signal": "AH10_2026-11-30"
   },
   {
-    "id": 49,
-    "kind": "BUY",
-    "time": "2026-11-02T16:00:03.606397+08:00",
-    "symbol": "sh601318",
-    "qty": 200,
-    "price": 52.85,
-    "value": 10570.0,
-    "fees": {
-      "commission": 5.0,
-      "stamp": 0.0,
-      "transfer": 0.11
-    },
-    "quote_time": "2026-11-02T15:59:33+08:00",
-    "signal": "AH10_2026-10-30",
-    "model": "opening_price_model",
-    "execution_time": "2026-11-02T09:30:00+08:00",
-    "observed_at": "2026-11-02T16:00:03.606397+08:00",
-    "price_source": "Tencent official open",
-    "same_day_delayed_recording": true
-  },
-  {
-    "id": 50,
+    "id": 66,
     "kind": "REJECT",
-    "time": "2026-11-02T16:00:03.606397+08:00",
-    "symbol": "sh600012",
+    "time": "2026-12-01T11:43:47.596595+08:00",
+    "symbol": "sh601919",
     "side": "BUY",
     "reason": "existing_position_or_slots_full",
-    "signal": "AH10_2026-10-30"
+    "signal": "AH10_2026-11-30"
   },
   {
-    "id": 51,
-    "kind": "BUY",
-    "time": "2026-11-02T16:00:03.606397+08:00",
-    "symbol": "sh601077",
-    "qty": 1600,
-    "price": 7.26,
-    "value": 11616.0,
-    "fees": {
-      "commission": 5.0,
-      "stamp": 0.0,
-      "transfer": 0.12
-    },
-    "quote_time": "2026-11-02T15:59:54+08:00",
-    "signal": "AH10_2026-10-30",
-    "model": "opening_price_model",
-    "execution_time": "2026-11-02T09:30:00+08:00",
-    "observed_at": "2026-11-02T16:00:03.606397+08:00",
-    "price_source": "Tencent official open",
-    "same_day_delayed_recording": true
+    "id": 67,
+    "kind": "REJECT",
+    "time": "2026-12-01T11:43:47.596595+08:00",
+    "symbol": "sh600690",
+    "side": "BUY",
+    "reason": "existing_position_or_slots_full",
+    "signal": "AH10_2026-11-30"
   },
   {
-    "id": 52,
-    "kind": "ENTITLEMENT",
-    "time": "2026-11-27T16:57:24.201629+08:00",
-    "symbol": "sz000333",
-    "qty": 100,
-    "record": "2026-11-27",
-    "ex": "2026-11-30"
-  },
-  {
-    "id": 53,
-    "kind": "EX_DIVIDEND",
-    "time": "2026-11-30T17:15:26.686451+08:00",
-    "symbol": "sz000333",
-    "net_receivable": 40.0,
-    "bonus": 0,
-    "assumed_due": "2026-12-28"
-  },
-  {
-    "id": 54,
-    "kind": "MISSED_CLOSE_INTENT",
-    "time": "2026-11-30T17:15:26.686451+08:00",
+    "id": 68,
+    "kind": "REJECT",
+    "time": "2026-12-01T11:43:47.596595+08:00",
     "symbol": "sh601318",
-    "reason": "no_preclose_intent_retry_next_session"
+    "side": "BUY",
+    "reason": "existing_position_or_slots_full",
+    "signal": "AH10_2026-11-30"
   },
   {
-    "id": 55,
-    "kind": "MISSED_CLOSE_INTENT",
-    "time": "2026-11-30T17:15:26.686451+08:00",
+    "id": 69,
+    "kind": "REJECT",
+    "time": "2026-12-01T11:43:47.596595+08:00",
+    "symbol": "sh600276",
+    "side": "BUY",
+    "reason": "existing_position_or_slots_full",
+    "signal": "AH10_2026-11-30"
+  },
+  {
+    "id": 70,
+    "kind": "REJECT",
+    "time": "2026-12-01T11:43:47.596595+08:00",
+    "symbol": "sh600660",
+    "side": "BUY",
+    "reason": "existing_position_or_slots_full",
+    "signal": "AH10_2026-11-30"
+  },
+  {
+    "id": 71,
+    "kind": "REJECT",
+    "time": "2026-12-01T11:43:47.596595+08:00",
+    "symbol": "sh601658",
+    "side": "BUY",
+    "reason": "existing_position_or_slots_full",
+    "signal": "AH10_2026-11-30"
+  },
+  {
+    "id": 72,
+    "kind": "REJECT",
+    "time": "2026-12-01T11:43:47.596595+08:00",
+    "symbol": "sz002352",
+    "side": "BUY",
+    "reason": "existing_position_or_slots_full",
+    "signal": "AH10_2026-11-30"
+  },
+  {
+    "id": 73,
+    "kind": "REJECT",
+    "time": "2026-12-01T11:43:47.596595+08:00",
     "symbol": "sh601077",
-    "reason": "no_preclose_intent_retry_next_session"
-  },
-  {
-    "id": "AH10_2026-11-30",
-    "kind": "SIGNAL_FROZEN",
-    "time": "2026-11-30T17:15:43.161920+08:00",
-    "count": 17,
-    "eligible": 161,
-    "buy_date": "2026-12-01",
-    "sha256": "a6aa75f89010d35b9999ab1a0c849131b0d9f4a6254c4238bbd46a54623a3b35"
+    "side": "BUY",
+    "reason": "existing_position_or_slots_full",
+    "signal": "AH10_2026-11-30"
   }
 ]
 ```
