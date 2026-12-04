@@ -1,11 +1,11 @@
 {
-  "asof": "2026-12-04T10:24:01.346576+08:00",
+  "asof": "2026-12-04T23:24:29.790863+08:00",
   "cash": 18441.14,
-  "market_value": 181046.0,
+  "market_value": 181025.0,
   "receivable": 40.0,
-  "nav": 199527.14,
-  "return": -0.002364299999999875,
+  "nav": 199506.14,
+  "return": -0.0024692999999998966,
   "positions": 17,
   "stale_marks": [],
-  "final_close_mark": false
+  "final_close_mark": true
 }
